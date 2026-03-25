@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="AW_Management_System_Proj/AW_Management_System_Proj.vcxproj" Id="22bf9140-d1da-4cae-89eb-96c8ff35176b" />
+</Solution>

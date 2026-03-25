@@ -1,0 +1,3 @@
+﻿  AW_Management_System_Proj_Challenge.cpp
+C:\Users\hansj\OneDrive\Desktop\C\AW_Management_System_Proj\AW_Management_System_Proj\AW_Management_System_Proj_Challenge.cpp(167,6): warning C4326: return type of 'main' should be 'int' instead of 'void'
+  AW_Management_System_Proj.vcxproj -> C:\Users\hansj\OneDrive\Desktop\C\AW_Management_System_Proj\x64\Debug\AW_Management_System_Proj.exe
